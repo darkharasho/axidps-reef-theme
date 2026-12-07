@@ -1,0 +1,39 @@
+{
+  "format": 1,
+  "id": "reef",
+  "label": "Reef",
+  "colours": {
+    "bg": "#0c1a1b",
+    "bar": "#102224",
+    "raise": "#132527",
+    "raise-hi": "#1a3033",
+    "btn": "#173033",
+    "btn-hi": "#203f43",
+    "line": "#1d3639",
+    "line-hi": "#2a4b4f",
+    "text": "#e6f2ee",
+    "title": "#ffd6c9",
+    "dim": "#8fb0aa",
+    "faint": "#628480",
+    "accent": "#ff7f6a",
+    "accent-hi": "#ffab9c",
+    "accent-line": "#6a3329",
+    "accent-soft": "rgba(255,127,106,0.14)",
+    "good": "#5fe0b0",
+    "bad": "#ff6a7a",
+    "tip": "#071011"
+  },
+  "font": "Lato",
+  "size": 12.5,
+  "corners": 10,
+  "controlCorners": 6,
+  "border": 1,
+  "rowHeight": 21,
+  "titleHeight": 30,
+  "titleBar": "fill",
+  "rows": "fill",
+  "look": {
+    "opacity": 0.92,
+    "blur": 1
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "darkharasho.reef-theme",
+  "name": "Reef theme",
+  "version": "1.0.0",
+  "author": "darkharasho",
+  "api": 2,
+  "summary": "Coral on sea green",
+  "windows": [],
+  "themes": [
+    "themes/reef.json"
+  ]
+}
